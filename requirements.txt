@@ -1,0 +1,11 @@
+qiskit
+qiskit-aer
+pycryptodome
+streamlit
+numpy
+matplotlib
+pandas
+scipy
+scikit-learn
+seaborn
+plotly
